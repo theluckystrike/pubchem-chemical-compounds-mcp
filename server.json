@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/pubchem-chemical-compounds-mcp",
   "title": "PubChem Chemical Compounds MCP",
   "description": "Query PubChem compounds by name or formula, molecular properties, synonyms, and descriptions.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/pubchem-chemical-compounds-mcp",
     "source": "github"
