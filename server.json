@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/pubchem-chemical-compounds-mcp",
+  "title": "PubChem Chemical Compounds MCP",
+  "description": "Query PubChem compounds by name or formula, molecular properties, synonyms, and descriptions.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/pubchem-chemical-compounds-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/pubchem-chemical-compounds-mcp/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://pubchem-chemical-compounds-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
